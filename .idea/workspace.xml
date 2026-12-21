@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="8e39209a-cfc9-48c8-acd6-5c0b858da635" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01.java" beforeDir="false" afterPath="$PROJECT_DIR$/01.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02.java" beforeDir="false" afterPath="$PROJECT_DIR$/02.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,63 +16,75 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ElanioJunior"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ElanioJunior/java-exercises.git",
+    "accountId": "752839e7-454b-4288-a339-6b3571fcb791"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.278040862191674" />
-      <entry key="MS500" value="3.1850840427640525" />
-      <entry key="S2" value="4.498561281105564" />
-      <entry key="S5" value="6.881319790018536" />
-      <entry key="S10" value="12.018822866341035" />
-      <entry key="S30" value="26.30532157915848" />
-      <entry key="S60" value="39.06025832594378" />
-      <entry key="M2" value="56.39262738377561" />
-      <entry key="M5" value="95.20971894499591" />
-      <entry key="M10" value="129.7749552625823" />
-      <entry key="M15" value="146.96919027597872" />
-      <entry key="M30" value="168.32794134919922" />
-      <entry key="H1" value="180.91601663805866" />
-      <entry key="H2" value="187.7593395548268" />
-      <entry key="H4" value="191.328459572234" />
-      <entry key="D1" value="194.38082904370867" />
-      <entry key="W1" value="194.9113677264877" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.316819313264866E-83" />
+      <entry key="S2" value="3.0499753058093506E-21" />
+      <entry key="S5" value="7.458015870129495E-9" />
+      <entry key="S10" value="1.453012625593762E-4" />
+      <entry key="S30" value="0.18844049779786395" />
+      <entry key="S60" value="1.5816848742989253" />
+      <entry key="M2" value="6.254476877930491" />
+      <entry key="M5" value="28.417489098646726" />
+      <entry key="M10" value="78.84635329692122" />
+      <entry key="M15" value="120.9077674223513" />
+      <entry key="M30" value="193.28063511063303" />
+      <entry key="H1" value="247.95836789534445" />
+      <entry key="H2" value="281.8146763290882" />
+      <entry key="H4" value="300.6882610443577" />
+      <entry key="D1" value="317.5099835105555" />
+      <entry key="W1" value="320.4987955837552" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000005057069263" />
+      <entry key="S10" value="1.0009529415213954" />
+      <entry key="S30" value="1.154187917228503" />
+      <entry key="S60" value="1.5634332464439455" />
+      <entry key="M2" value="2.1922473934205513" />
+      <entry key="M5" value="3.3457904950213884" />
+      <entry key="M10" value="4.269784245055919" />
+      <entry key="M15" value="4.723343636636496" />
+      <entry key="M30" value="5.288159287682041" />
+      <entry key="H1" value="5.623004579417089" />
+      <entry key="H2" value="5.8058482651753085" />
+      <entry key="H4" value="5.901459072166102" />
+      <entry key="D1" value="5.9833684872524735" />
+      <entry key="W1" value="5.997618914697128" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2517391615760218" />
-      <entry key="MS500" value="3.1718651575692047" />
-      <entry key="S2" value="4.493879894550201" />
-      <entry key="S5" value="6.878381611339836" />
-      <entry key="S10" value="12.01617195256395" />
-      <entry key="S30" value="26.303096499642777" />
-      <entry key="S60" value="39.058349521758544" />
-      <entry key="M2" value="56.39060674248381" />
-      <entry key="M5" value="95.20736772442572" />
-      <entry key="M10" value="129.77302687577827" />
-      <entry key="M15" value="146.96765248479892" />
-      <entry key="M30" value="168.32701554183296" />
-      <entry key="H1" value="180.91550748790587" />
-      <entry key="H2" value="187.75907241233415" />
-      <entry key="H4" value="191.32832272439913" />
-      <entry key="D1" value="194.38080576877343" />
-      <entry key="W1" value="194.91136438990324" />
+      <entry key="MS100" value="7.50427334613287E-4" />
+      <entry key="MS500" value="0.23717107878511348" />
+      <entry key="S2" value="0.6978553820610832" />
+      <entry key="S5" value="0.8659770825923201" />
+      <entry key="S10" value="0.9316057728345383" />
+      <entry key="S30" value="1.3122373735302046" />
+      <entry key="S60" value="3.1169525230604878" />
+      <entry key="M2" value="8.419593129114302" />
+      <entry key="M5" value="31.74113416722644" />
+      <entry key="M10" value="83.09973817295021" />
+      <entry key="M15" value="125.61819729120096" />
+      <entry key="M30" value="198.56097080435285" />
+      <entry key="H1" value="253.57701648810547" />
+      <entry key="H2" value="287.6182186899243" />
+      <entry key="H4" value="306.5885327502761" />
+      <entry key="D1" value="323.4931490993227" />
+      <entry key="W1" value="326.4963853873514" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -84,22 +96,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/elani/Downloads/java-exercises",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/elani/Downloads/java-exercises&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="java-exercises" />
