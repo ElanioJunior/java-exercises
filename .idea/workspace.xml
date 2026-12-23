@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d7e3a493-be5f-4127-8e49-1f73040917a7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/05.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04.java" beforeDir="false" afterPath="$PROJECT_DIR$/04.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,81 +16,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "ElanioJunior"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ElanioJunior&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/ElanioJunior/java-exercises.git",
-    "accountId": "752839e7-454b-4288-a339-6b3571fcb791"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ElanioJunior/java-exercises.git&quot;,
+    &quot;accountId&quot;: &quot;752839e7-454b-4288-a339-6b3571fcb791&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.812516715981888" />
-      <entry key="MS500" value="2.39785981867221" />
-      <entry key="S2" value="2.804265718131382" />
-      <entry key="S5" value="2.9172971508673866" />
-      <entry key="S10" value="2.9730489919964382" />
-      <entry key="S30" value="3.6776255289689" />
-      <entry key="S60" value="5.122354004886277" />
-      <entry key="M2" value="6.828082652892328" />
-      <entry key="M5" value="8.574781749358475" />
-      <entry key="M10" value="12.050950019794486" />
-      <entry key="M15" value="19.475097834314916" />
-      <entry key="M30" value="46.76167794798499" />
-      <entry key="H1" value="82.84810298626404" />
-      <entry key="H2" value="113.19480478367097" />
-      <entry key="H4" value="133.07154157680012" />
-      <entry key="D1" value="152.6951548952447" />
-      <entry key="W1" value="156.37675309560228" />
+      <entry key="MS100" value="1.0000000781055336" />
+      <entry key="MS500" value="1.0386615737091185" />
+      <entry key="S2" value="1.6405604342225821" />
+      <entry key="S5" value="2.4640181389218228" />
+      <entry key="S10" value="3.0527052050810437" />
+      <entry key="S30" value="3.680017745652435" />
+      <entry key="S60" value="4.253843431954241" />
+      <entry key="M2" value="6.03814730858763" />
+      <entry key="M5" value="14.291557480078158" />
+      <entry key="M10" value="32.67885323390094" />
+      <entry key="M15" value="50.91906202257263" />
+      <entry key="M30" value="96.10713085028773" />
+      <entry key="H1" value="153.10423026985072" />
+      <entry key="H2" value="204.84714375030228" />
+      <entry key="H4" value="241.02187556768385" />
+      <entry key="D1" value="278.53396983845" />
+      <entry key="W1" value="285.76906330137757" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.362021469367595E-226" />
-      <entry key="MS500" value="6.7117657510906464E-46" />
-      <entry key="S2" value="5.089899387318108E-12" />
-      <entry key="S5" value="3.038670985636818E-5" />
-      <entry key="S10" value="0.0055124141586394065" />
-      <entry key="S30" value="0.17665012395367755" />
-      <entry key="S60" value="0.4202976611347945" />
-      <entry key="M2" value="0.6483066480641884" />
-      <entry key="M5" value="0.860807041987021" />
-      <entry key="M10" value="1.365908628572593" />
-      <entry key="M15" value="2.3611625126862057" />
-      <entry key="M30" value="6.278396123786338" />
-      <entry key="H1" value="12.304752882876297" />
-      <entry key="H2" value="17.990639714506564" />
-      <entry key="H4" value="21.971392561001448" />
-      <entry key="D1" value="26.07745997538526" />
-      <entry key="W1" value="26.865968246419715" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.9291867750073943E-105" />
+      <entry key="S2" value="7.921791335976834E-27" />
+      <entry key="S5" value="4.7824434424895096E-11" />
+      <entry key="S10" value="9.485449135240758E-6" />
+      <entry key="S30" value="0.033361372897780794" />
+      <entry key="S60" value="0.25807587965980805" />
+      <entry key="M2" value="0.7208412465293549" />
+      <entry key="M5" value="1.6421425311950064" />
+      <entry key="M10" value="3.8301328661614593" />
+      <entry key="M15" value="6.259405032618169" />
+      <entry key="M30" value="12.620200734956578" />
+      <entry key="H1" value="21.358969162538354" />
+      <entry key="H2" value="30.022916322862418" />
+      <entry key="H4" value="36.448783687996254" />
+      <entry key="D1" value="43.395414392806664" />
+      <entry key="W1" value="44.7658904995577" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9112649009905899" />
-      <entry key="MS500" value="1.7750701488490468" />
-      <entry key="S2" value="2.5531066329626277" />
-      <entry key="S5" value="2.8050864392935666" />
-      <entry key="S10" value="2.919174296828917" />
-      <entry key="S30" value="3.8195628173444867" />
-      <entry key="S60" value="5.51129331309977" />
-      <entry key="M2" value="7.452804868349776" />
-      <entry key="M5" value="9.422977171807865" />
-      <entry key="M10" value="13.407978944730754" />
-      <entry key="M15" value="21.827393273505503" />
-      <entry key="M30" value="53.03063442700023" />
-      <entry key="H1" value="95.144769836614" />
-      <entry key="H2" value="131.17992891831403" />
-      <entry key="H4" value="155.03967999635339" />
-      <entry key="D1" value="178.77198911884312" />
-      <entry key="W1" value="183.2426296876432" />
+      <entry key="MS100" value="0.001912930276101993" />
+      <entry key="MS500" value="0.2919654639058169" />
+      <entry key="S2" value="1.1168461235164804" />
+      <entry key="S5" value="2.0812903746691025" />
+      <entry key="S10" value="2.8016856308697076" />
+      <entry key="S30" value="3.6089679144023186" />
+      <entry key="S60" value="4.450082957387636" />
+      <entry key="M2" value="6.715643669231982" />
+      <entry key="M5" value="15.893284108462126" />
+      <entry key="M10" value="36.46594414597067" />
+      <entry key="M15" value="57.136670803571434" />
+      <entry key="M30" value="108.692878415916" />
+      <entry key="H1" value="174.43876201195204" />
+      <entry key="H2" value="234.8548007039485" />
+      <entry key="H4" value="277.4619925471781" />
+      <entry key="D1" value="321.927762232601" />
+      <entry key="W1" value="330.5347172101936" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 2
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3NqBhQYTRFk4vfkym2baQJHhZDm" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -107,9 +107,23 @@
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)"
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="java-exercises" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="java-exercises" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
