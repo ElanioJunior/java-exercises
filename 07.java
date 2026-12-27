@@ -7,9 +7,17 @@ class SqueakyClean {
            if (Character.isWhitespace(chars[i])){
                builder.append('_');
            }
-           if (Character.isLetter(chars[i])){
-               builder.append(chars[i]);
+           else if (Character.isDigit(chars[i])){
+                continue;
            }
+           else if (chars[i]=='-'){
+               if(i+1< chars.length&&Character.isLetter(chars[i+1])){
+               chars[i+1]=Character.toUpperCase(chars[i+1]);
+           }}
+           else {
+           builder.append(chars[i]);}
        }
+       String builString = builder.toString();
+       return builString;
     }
 }
