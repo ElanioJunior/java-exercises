@@ -21,7 +21,7 @@ class SqueakyClean {
                if(i+1< chars.length&&Character.isLetter(chars[i+1])){
                chars[i+1]=Character.toUpperCase(chars[i+1]);
            }}
-           else {
+           else if (Character.isLetter(chars[i])){
            builder.append(chars[i]);}
        }
        String builString = builder.toString();
