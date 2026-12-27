@@ -8,7 +8,14 @@ class SqueakyClean {
                builder.append('_');
            }
            else if (Character.isDigit(chars[i])){
-                continue;
+                switch (chars[i]){
+                    case '4': builder.append('a'); break;
+                    case '3': builder.append('e'); break;
+                    case '0': builder.append('o'); break;
+                    case '1': builder.append('l'); break;
+                    case '7': builder.append('t'); break;
+                    default: continue;
+                }
            }
            else if (chars[i]=='-'){
                if(i+1< chars.length&&Character.isLetter(chars[i+1])){
