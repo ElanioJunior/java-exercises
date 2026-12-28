@@ -1,6 +1,8 @@
 class NeedForSpeed {
     private int speed=0;
     private int batteryDrain=0;
+    private int distance=0;
+    private in battery=100;
     NeedForSpeed(int speed, int batteryDrain) {
         this.speed=speed;
         this.batteryDrain=batteryDrain;
@@ -15,7 +17,8 @@ class NeedForSpeed {
     }
 
     public void drive() {
-        throw new UnsupportedOperationException("Please implement the NeedForSpeed.drive() method");
+        distance+=speed;
+        battery-=batteryDrain;
     }
 
     public static NeedForSpeed nitro() {
