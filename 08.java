@@ -17,6 +17,9 @@ public class JedliksToyCar {
     }
 
     public void drive() {
-        throw new UnsupportedOperationException("Please implement the JedliksToyCar.drive()  method");
+        if (battery>0){
+        meters+=20;
+        battery--;
+        }
     }
 }
