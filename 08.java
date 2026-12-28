@@ -6,7 +6,7 @@ public class JedliksToyCar {
         }
 
     public String distanceDisplay() {
-        throw new UnsupportedOperationException("Please implement the JedliksToyCar.distanceDisplay()  method");
+        return "Driven" + " " + meters + " meters";
     }
 
     public String batteryDisplay() {
