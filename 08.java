@@ -10,7 +10,10 @@ public class JedliksToyCar {
     }
 
     public String batteryDisplay() {
-        throw new UnsupportedOperationException("Please implement the JedliksToyCar.batteryDisplay()  method");
+        switch (battery) {
+            case 0:return "Battery empty";
+            default: return "Battery at " + battery + "%";
+        }
     }
 
     public void drive() {
