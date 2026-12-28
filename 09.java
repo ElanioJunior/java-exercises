@@ -24,8 +24,9 @@ class NeedForSpeed {
 }
 
 class RaceTrack {
+    private int distance = 0;
     RaceTrack(int distance) {
-        throw new UnsupportedOperationException("Please implement the RaceTrack constructor");
+        this.distance=distance;
     }
 
     public boolean canFinishRace(NeedForSpeed car) {
