@@ -9,16 +9,18 @@ class NeedForSpeed {
     }
 
     public boolean batteryDrained() {
-        throw new UnsupportedOperationException("Please implement the NeedForSpeed.batteryDrained() method");
+        return battery-batteryDrain<0;
     }
 
     public int distanceDriven() {
-        throw new UnsupportedOperationException("Please implement the NeedForSpeed.distanceDriven() method");
+        return distance;
     }
 
     public void drive() {
-        distance+=speed;
-        battery-=batteryDrain;
+        if (!batteryDrained()) {
+            distance += speed;
+            battery -= batteryDrain;
+        }
     }
 
     public static NeedForSpeed nitro() {
