@@ -1,6 +1,7 @@
 public class JedliksToyCar {
     private int battery=100;
     private int meters=0;
+
     public static JedliksToyCar buy() {
         return new JedliksToyCar();
         }
