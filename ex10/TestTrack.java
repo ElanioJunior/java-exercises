@@ -1,4 +1,5 @@
 package ex10;
+import java.util.Collections;
 import java.util.List;
 
 public class TestTrack {
@@ -8,6 +9,7 @@ public class TestTrack {
     }
 
     public static List<ProductionRemoteControlCar> getRankedCars(List<ProductionRemoteControlCar> cars) {
-        throw new UnsupportedOperationException("Please implement the (static) TestTrack.getRankedCars() method");
+        Collections.sort(cars);
+        return cars;
     }
 }

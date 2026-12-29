@@ -1,6 +1,13 @@
 package ex10;
-class ProductionRemoteControlCar implements RemoteControlCar {
+class ProductionRemoteControlCar implements RemoteControlCar, Comparable<ProductionRemoteControlCar> {
 int distance=0;
+int numberOfVictories=0;
+
+    @Override
+    public int compareTo(ProductionRemoteControlCar o) {
+        return o.numberOfVictories-this.numberOfVictories;
+    }
+
     @Override
     public void drive() {
         distance+=10;
@@ -12,10 +19,10 @@ int distance=0;
     }
 
     public int getNumberOfVictories() {
-        throw new UnsupportedOperationException("Please implement the ProductionRemoteControlCar.getNumberOfVictories() method");
+        return numberOfVictories;
     }
 
     public void setNumberOfVictories(int numberOfVictories) {
-        throw new UnsupportedOperationException("Please implement the ProductionRemoteControlCar.setNumberOfVictories() method");
+        this.numberOfVictories=numberOfVictories;
     }
 }
